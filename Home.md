@@ -4,3 +4,7 @@ Here you can view all of our TerraPlugins.
 Any questions or need support?
 Join [our discord](https://discord.gg/K4hTV4RZWD) !
 
+# TerraPlugins: Basics
+
+
+
