@@ -6,5 +6,13 @@ Join [our discord](https://discord.gg/K4hTV4RZWD) !
 
 ## TerraPlugins: Basics
 
+What does this plugin include?
+It includes: 
+ - Join Message
+ - Leave Message
+ - New Player Join Message
+
+Download: 
+
 
 
