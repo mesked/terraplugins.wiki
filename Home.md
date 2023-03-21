@@ -12,6 +12,8 @@ It includes:
  - Leave Message
  - New Player Join Message
 
+(Everything is customizable in the config.yml)
+
 Download: https://www.spigotmc.org/resources/terra-plugins-basics.108750/
 
 
