@@ -12,7 +12,7 @@ It includes:
  - Leave Message
  - New Player Join Message
 
-Download: 
+Download: https://www.spigotmc.org/resources/terra-plugins-basics.108750/
 
 
 
